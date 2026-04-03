@@ -1,0 +1,1 @@
+import{u as t}from"./query-CgrIqMvU.js";import{b as a}from"./index-B-_4oiPe.js";const s={all:["products"],lists:()=>[...s.all,"list"],list:t=>[...s.lists(),t],detail:t=>[...s.all,"detail",t]};function e(e={}){return t({queryKey:s.list(e),queryFn:async()=>(await a.get("/products",{params:e})).data,select:t=>({products:t.data||[],metadata:t.metadata})})}export{e as u};

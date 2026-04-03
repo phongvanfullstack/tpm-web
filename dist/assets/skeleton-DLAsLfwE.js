@@ -1,0 +1,1 @@
+import{j as e}from"./vendor-react-B0NLNHQo.js";import{c as r}from"./index-B-_4oiPe.js";function s({className:s,...a}){return e.jsx("div",{className:r("rounded bg-surface-hover","animate-pulse",s),...a})}export{s as S};

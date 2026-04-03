@@ -1,0 +1,1 @@
+import{j as s}from"./vendor-react-B0NLNHQo.js";import{d as a}from"./index-B-_4oiPe.js";import{A as r,a as t}from"./finance-D0nVfCPb.js";const e={[t.PENDING]:"warning",[t.CALCULATED]:"secondary",[t.POSTED]:"success",[t.REVERSED]:"destructive"};function n({status:t,className:n}){const c=e[t]||"default",o=r[t]||t;return s.jsx(a,{variant:c,className:n,children:o})}export{n as A};
